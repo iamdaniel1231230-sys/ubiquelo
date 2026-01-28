@@ -1,0 +1,255 @@
+
+<html lang="escontaacto">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta a TransCarga Pro. Solicita tu cotización gratuita de transporte de carga. Respuesta en menos de 24 horas.">
+    <title>Contacto - Ubicarg</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">
+                <img src="imagenes/LOGO.png" alt="Ubicarg">
+                
+            </div>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="flota.html">Nuestra Flota</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero-interno">
+        <div class="hero-content">
+            <h1>Contáctanos</h1>
+            <p>Estamos listos para ayudarte. Respuesta garantizada en menos de 24 horas</p>
+        </div>
+    </section>
+
+    <!-- Información de Contacto -->
+    <section style="background: white;">
+        <div class="container">
+            <div class="contacto-info">
+                <div class="info-card">
+                    <div class="info-icon">📞</div>
+                    <h3>Teléfono</h3>
+                    <p>+57 3102275112</p>
+                    <p></p>
+                    <p style="color: var(--gris-medio); font-size: 0.85rem; margin-top: 0.5rem;">Lun - Vie: 9am - 10pm<br>Sáb: 9am - 6pm</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p>ubicarglogistic@gmail.com</p>
+                    <p style="color: var(--gris-medio); font-size: 0.85rem; margin-top: 0.5rem;">Respuesta en 24 horas</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">📍</div>
+                    <h3>Oficina Principal</h3>
+                    <p>Cra 32 # 6-18</p>
+                    <p>Bogotá, Colombia</p>
+                    <p style="color: var(--gris-medio); font-size: 0.85rem; margin-top: 0.5rem;">Zona Industrial Norte</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Cotización -->
+    <section class="cotizacion">
+        <div class="container">
+            <h2 class="section-title">Solicita tu Cotización Gratuita</h2>
+            <p class="section-subtitle">Completa el formulario y recibe tu cotización personalizada</p>
+            <form id="cotizacionForm">
+                <div class="form-success" id="formSuccess">
+                    ✓ ¡Cotización enviada exitosamente! Te contactaremos pronto.
+                </div>
+                <div class="form-error" id="formError">
+                    ✗ Error al enviar. Por favor intenta nuevamente.
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo *</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Juan Pérez">
+                    </div>
+                    <div class="form-group">
+                        <label for="empresa">Empresa</label>
+                        <input type="text" id="empresa" name="empresa" placeholder="Mi Empresa S.A.">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="correo@empresa.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono *</label>
+                        <input type="tel" id="telefono" name="telefono" required placeholder="+57 300 123 4567">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="origen">Ciudad de Origen *</label>
+                        <input type="text" id="origen" name="origen" required placeholder="Bogotá">
+                    </div>
+                    <div class="form-group">
+                        <label for="destino">Ciudad de Destino *</label>
+                        <input type="text" id="destino" name="destino" required placeholder="Medellín">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="tipoCarga">Tipo de Carga *</label>
+                        <select id="tipoCarga" name="tipoCarga" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="general">Carga Masiva</option>
+                            <option value="refrigerada">Carga Semi-Masiva</option>
+                            <option value="peligrosa">Carga Consolidada</option>
+                            <option value="sobredimensionada">Bodega</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="peso">Peso Aproximado (kg)</label>
+                        <input type="number" id="peso" name="peso" placeholder="1000">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fecha">Fecha Estimada de Envío</label>
+                        <input type="date" id="fecha" name="fecha">
+                    </div>
+                    <div class="form-group">
+                        <label for="urgencia">Urgencia</label>
+                        <select id="urgencia" name="urgencia">
+                            <option value="normal">Normal</option>
+                            <option value="urgente">Urgente (24-48h)</option>
+                            <option value="express">Express (mismo día)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="detalles">Detalles Adicionales</label>
+                    <textarea id="detalles" name="detalles" placeholder="Describe tu carga, fechas de entrega, o cualquier requerimiento especial..."></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%;">Enviar Solicitud de Cotización</button>
+                
+                <p style="text-align: center; color: var(--gris-medio); font-size: 0.85rem; margin-top: 1rem;">
+                    Al enviar este formulario aceptas nuestra política de privacidad
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Mapa -->
+    <section style="background: white;">
+        <div class="container">
+            <h2 class="section-title">Encuéntranos</h2>
+            <p class="section-subtitle">Visítanos en nuestra oficina principal</p>
+            
+            <div class="mapa-container">
+                <!-- Reemplaza este iframe con tu ubicación real de Google Maps -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.918029605308!2d-74.10215022429074!3d4.608694342446762!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f996a962df8e7%3A0x9d90d48dc2fbb35d!2sCra.%2032%20%236-18%2C%20Bogot%C3%A1!5e0!3m2!1ses-419!2sco!4v1769554927266!5m2!1ses-419!2sco"
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section style="background: var(--gris-claro);">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <p class="section-subtitle">Resolvemos tus dudas más comunes</p>
+            
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="servicio-detalle">
+                    <h3>¿Cuánto tiempo tarda una cotización?</h3>
+                    <p>Respondemos todas las cotizaciones en menos de 24 horas hábiles. Para envíos urgentes, puedes llamarnos directamente y te atendemos de inmediato.</p>
+                </div>
+
+                <div class="servicio-detalle">
+                    <h3>¿Cómo puedo rastrear mi envío?</h3>
+                    <p>Una vez confirmado tu envío, recibirás un número de seguimiento con el que podrás rastrear tu carga en tiempo real a través de nuestra plataforma o por WhatsApp.</p>
+                </div>
+
+                <div class="servicio-detalle">
+                    <h3>¿Qué documentos necesito para enviar?</h3>
+                    <p>Dependiendo del tipo de carga, puedes necesitar: factura comercial, remesa terrestre, certificados (para perecederos o peligrosos), y documento de identidad del remitente.</p>
+                </div>
+
+                <div class="servicio-detalle">
+                    <h3>¿Tienen seguro para la carga?</h3>
+                    <p>Sí, todas nuestras cargas están aseguradas. El seguro básico está incluido, y ofrecemos opciones de cobertura ampliada según el valor de tu mercancía.</p>
+                </div>
+
+                <div class="servicio-detalle">
+                    <h3>¿Hacen envíos a todo el país?</h3>
+                    <p>Sí, tenemos cobertura nacional completa. Llegamos a todas las ciudades principales y municipios intermedios de Colombia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Ubicarg</h3>
+                <p>Tu socio logístico de confianza. Conectamos negocios con soluciones de transporte eficientes y seguras.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="flota.html">Nuestra Flota</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>📞 +57 3102275112</p>
+                <p>✉️ ubicarglogistic@gmail.com</p>
+                <p>📍 Bogotá, Colombia</p>
+            </div>
+            <div class="footer-section">
+                <h3>Horario de Atención</h3>
+                <p>Lunes - Viernes: 9:00am - 10:00pm</p>
+                <p>Sábados: 9:00am - 6:00pm</p>
+                <p>Domingos: Cerrado</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Ubicarg. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/573102275112?text=Quiero%20cotizar%20un%20servicio%20de%20transporte"
+   target="_blank"
+   class="whatsapp-btn"
+   title="Chatea con nosotros en WhatsApp">
+    <img src="imagenes/ws.png" alt="WhatsApp">
+</a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
